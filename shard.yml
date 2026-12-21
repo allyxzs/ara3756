@@ -1,0 +1,10 @@
+name: ara3756
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Focus & Pomodoro Date Offset Calculator — adds days across focus days from a fixed start day-of-year: end day-of-year, years crossed, total hours and weeks (ARA 3756, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3756:
+    main: src/main.cr
